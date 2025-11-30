@@ -1,0 +1,4 @@
+__pycache__/
+alunos.db
+venv/
+.env
